@@ -1,0 +1,9 @@
+Portis Privacy Policy
+
+Portis does not collect, store or transmit any personal data. It reads the list of open ports and running processes on your Mac to display them to you. This information stays on your Mac and is never sent anywhere. Portis has no analytics, no advertising and no accounts.
+
+If you choose to install the optional kill script, it is saved to ~/Library/Application Scripts/dev.keks.portis and is only used to end processes you select.
+
+Questions: portis@keks.dev
+
+
